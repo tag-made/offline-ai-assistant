@@ -36,8 +36,13 @@ Phase 2 ✅
 - Context management
 - Runtime memory controls
 
-Phase 3 🔄
-- Voice input/output (in progress)
+Phase 3 ✅
+- Voice input/output
+- with 20 seconds for input 
+
+phase 4 🔄
+- local file accession
+- intelligence expansion
 
 ## Roadmap
 
