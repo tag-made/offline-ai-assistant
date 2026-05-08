@@ -1,3 +1,4 @@
+<img width="1918" height="1057" alt="Offline-chatbot 2" src="https://github.com/user-attachments/assets/dc653d0f-8bc3-4a7b-a588-c89e805c1272" />
 # Offline AI Assistant
 
 A personal offline AI assistant built using:
