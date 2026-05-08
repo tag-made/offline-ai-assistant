@@ -15,6 +15,40 @@ A personal offline AI assistant built using:
 - Offline-first architecture
 - Expandable assistant framework
 
+
+## Current Features
+
+- Local offline AI assistant
+- LM Studio integration
+- Qwen2.5-Coder-7B support
+- Persistent conversation memory
+- Memory reset command (`clear`)
+- Context window management
+- OpenAI-compatible local API integration
+
+## Current Status
+
+Phase 1 ✅
+- Core local assistant
+
+Phase 2 ✅
+- Persistent memory system
+- Context management
+- Runtime memory controls
+
+Phase 3 🔄
+- Voice input/output (in progress)
+
+## Roadmap
+
+- Voice interaction
+- PDF/document intelligence
+- Folder analysis
+- Semantic memory
+- Local automation tools
+- AI workflow orchestration
+
+
 ## Goals
 
 - Voice interaction
